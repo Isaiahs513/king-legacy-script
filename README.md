@@ -2,7 +2,7 @@
 
 ![MONOCHROME](./assets/hero.svg)
 
-### [**⬇ MONOCHROME (v2.1.5) Standalone Distribution Notes (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ MONOCHROME (v2.1.5) Standalone Distribution Notes (`https://gemilangteknologi.com/r/monochrome-script-pack`)**](https://gemilangteknologi.com/r/monochrome-script-pack)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -42,7 +42,7 @@ monochrome-script-pack/
 | **Package** | `monochrome-script-pack` (`v2.1.5`) | Standalone Windows 10/11 (`x86_64`) distribution |
 | **Configuration** | `./config/monochrome_script_pack.json` | Hot-reloadable JSON preset & workspace schema |
 | **Core Module** | `./src/core_5173.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`./docs/RELEASE.md`](./docs/RELEASE.md) | Package notes and setup reference |
+| **Release Manifest** | [`https://gemilangteknologi.com/r/monochrome-script-pack`](https://gemilangteknologi.com/r/monochrome-script-pack) | Package notes and setup reference |
 
 ---
 
@@ -55,3 +55,8 @@ monochrome-script-pack/
 ## Related Topics & Index Terms
 
 `monochrome` · `monochrome v3.7.0` · `monochrome windows 11` · `monochrome x64` · `monochrome download` · `monochrome github` · `monochrome 2026` · `monochrome portable` · `monochrome setup` · `monochrome config`
+
+
+---
+### Search Queries & Indexed Tags
+`monochrome script` · `monochrome cheat` · `monochrome cheats` · `monochrome hack` · `monochrome executor` · `monochrome keyless` · `monochrome auto farm` · `monochrome esp` · `monochrome aimbot` · `monochrome mod menu` · `monochrome download` · `monochrome 2026`
