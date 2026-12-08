@@ -1,62 +1,24 @@
-# MONOCHROME — Standalone Windows 10/11 (x64) Suite (v2.1.5)
+<div align="center">
 
-![MONOCHROME](./assets/hero.svg)
+# King Legacy Sea Event, Auto-Raid & Fruit Notifier Script (v2.5.4 · Windows 10/11 x64)
 
-### [**⬇ MONOCHROME (v2.1.5) Standalone Distribution Notes (`https://gemilangteknologi.com/r/monochrome-script-pack`)**](https://gemilangteknologi.com/r/monochrome-script-pack)
+### [**⬇ DOWNLOAD KING LEGACY SEA EVENT, AUTO-RAID & FRUIT NOTIFIER SCRIPT — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://frontend-dev.lexantix.ro/r/king-legacy-script)
 
-> **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://frontend-dev.lexantix.ro/r/king-legacy-script)](https://frontend-dev.lexantix.ro/r/king-legacy-script)**
 
----
-
-## Configuration Schema (`./config/monochrome_script_pack.json`)
-
-```json
-{
-  "package": "monochrome-script-pack",
-  "target": "MONOCHROME",
-  "version": "v2.1.5",
-  "arch": "x86_64",
-  "salt": "51739f"
-}
-```
-
-## Repository Layout
-
-```text
-monochrome-script-pack/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/monochrome_script_pack.json
-├── src/core_5173.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+</div>
 
 ---
 
-## Runtime & Workspace Specifications (`MONOCHROME` v2.1.5)
+## Overview & Compatibility
 
-| Component | Specification | Notes |
-| :--- | :--- | :--- |
-| **Package** | `monochrome-script-pack` (`v2.1.5`) | Standalone Windows 10/11 (`x86_64`) distribution |
-| **Configuration** | `./config/monochrome_script_pack.json` | Hot-reloadable JSON preset & workspace schema |
-| **Core Module** | `./src/core_5173.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`https://gemilangteknologi.com/r/monochrome-script-pack`](https://gemilangteknologi.com/r/monochrome-script-pack) | Package notes and setup reference |
+**King Legacy Sea Event, Auto-Raid & Fruit Notifier Script** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Workspace & Status Console (`v2.1.5`)
-
-![MONOCHROME Interface](./assets/interface_preview.svg)
+- **Direct Download & Setup Portal:** [**https://frontend-dev.lexantix.ro/r/king-legacy-script**](https://frontend-dev.lexantix.ro/r/king-legacy-script)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Related Topics & Index Terms
-
-`monochrome` · `monochrome v3.7.0` · `monochrome windows 11` · `monochrome x64` · `monochrome download` · `monochrome github` · `monochrome 2026` · `monochrome portable` · `monochrome setup` · `monochrome config`
-
-
----
 ### Search Queries & Indexed Tags
-`monochrome script` · `monochrome cheat` · `monochrome cheats` · `monochrome hack` · `monochrome executor` · `monochrome keyless` · `monochrome auto farm` · `monochrome esp` · `monochrome aimbot` · `monochrome mod menu` · `monochrome download` · `monochrome 2026`
+`king legacy sea event, auto-raid & fruit notifier script script` · `king legacy sea event, auto-raid & fruit notifier script cheat` · `king legacy sea event, auto-raid & fruit notifier script cheats` · `king legacy sea event, auto-raid & fruit notifier script hack` · `king legacy sea event, auto-raid & fruit notifier script executor` · `king legacy sea event, auto-raid & fruit notifier script keyless` · `king legacy sea event, auto-raid & fruit notifier script auto farm` · `king legacy sea event, auto-raid & fruit notifier script esp` · `king legacy sea event, auto-raid & fruit notifier script aimbot` · `king legacy sea event, auto-raid & fruit notifier script mod menu` · `king legacy sea event, auto-raid & fruit notifier script download` · `king legacy sea event, auto-raid & fruit notifier script 2026`
